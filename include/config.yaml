@@ -1,0 +1,41 @@
+aws_conn_id: aws_conn_id
+
+s3:
+  bucket: 
+  folder: 
+
+
+snowflake:
+  conn_id: my_snowflake_conn
+  database: RETAIL_DB
+  targets:
+    sales:
+      schema: CLEANSED_LAYER
+      table: SALES_DATA
+    products:
+      schema: CLEANSED_LAYER
+      table: PRODUCTS_DATA
+    merged:
+      schema: CLEANSED_LAYER
+      table: MERGED_DATA
+    enriched:
+      schema: BUSINESS_LAYER
+      table: ENRICHED_DATA
+    peak:
+      schema: PRESENTATION_LAYER
+      table: PEAK_SALES_HOURS
+    products_revenue:
+      schema: PRESENTATION_LAYER
+      table: PRODUCTS_REVENUE
+    seasonal:
+      schema: PRESENTATION_LAYER
+      table:  SEASONAL_SALES
+    region:
+      schema: PRESENTATION_LAYER
+      table: REGION_REVENUE
+    order:
+      schema: PRESENTATION_LAYER
+      table: ORDER_STATUS_BREAKDOWN
+    
+    
+    
